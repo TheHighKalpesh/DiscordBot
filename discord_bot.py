@@ -228,4 +228,4 @@ async def calendar(ctx):
 async def before_send_message_at_5am():
     await bot.wait_until_ready()
 
-bot.run("MTI3NDAxMjg1MTQzNDE2NDMzMA.GUrFtt.BNb1z04Y2e23xpKQ17D0RReyWDVrXQtzhXAoO8")
+bot.run("PUT HERE DISCORD TOKEN")
